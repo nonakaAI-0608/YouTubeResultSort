@@ -1,0 +1,5 @@
+* -text
+
+# 利用者向けZIPに入れない開発用ファイル
+.gitignore export-ignore
+.gitattributes export-ignore
