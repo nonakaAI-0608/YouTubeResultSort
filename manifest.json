@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "YouTube 検索結果ソート",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "YouTube のキーワード検索・ハッシュタグの結果を、ニコニコ動画のように再生数・投稿日時・高評価数・再生時間の多い順／少ない順で並べ替え、投稿日時の範囲で絞り込めます。",
   "permissions": [
     "storage",
@@ -28,7 +28,10 @@
   "browser_specific_settings": {
     "gecko": {
       "id": "youtube-result-sort@example.invalid",
-      "strict_min_version": "109.0"
+      "strict_min_version": "109.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
     }
   }
 }

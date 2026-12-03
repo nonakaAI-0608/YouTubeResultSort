@@ -1,4 +1,4 @@
-YouTube 検索結果ソート（Firefox 拡張機能） v1.1.0
+YouTube 検索結果ソート（Firefox 拡張機能） v1.1.1
 =================================================
 
 YouTube のキーワード検索・ハッシュタグの結果を、ニコニコ動画のように
@@ -47,17 +47,17 @@ YouTube のキーワード検索・ハッシュタグの結果を、ニコニコ
 - 通信は YouTube（www.youtube.com）とだけ行います。外部のサーバーは使いません。
 
 ■ インストール方法
-(A) お試し（Firefox を閉じると外れます）
-  1. Firefox のアドレス欄に about:debugging#/runtime/this-firefox と入力
-  2. 「一時的なアドオンを読み込む...」を押し、このフォルダの manifest.json を選ぶ
+  YouTubeResultSort_v1.1.1.xpi（リリースに添付）は Mozilla の署名済みなので、通常版の Firefox に
+  そのまま常用インストールできます（Firefox を閉じても外れません）。
+  1. YouTubeResultSort_v1.1.1.xpi を Firefox のウィンドウにドラッグ＆ドロップする
+     （または、アドレス欄に about:addons と入力 → 右上の歯車 →
+       「ファイルからアドオンをインストール...」でこの .xpi を選ぶ）
+  2. 確認が出たら「追加」を押す
+  更新するときは、新しい版の .xpi を同じ手順で入れれば上書きされます。
 
-(B) 常用する場合
-  通常版の Firefox は署名済みのアドオンしか常時インストールできません。次のどちらかです。
-  - addons.mozilla.org の開発者ハブで「自分で配布（unlisted）」として署名を受け、
-    署名済みの .xpi をインストールする
-  - Firefox Developer Edition / Nightly で about:config の
-    xpinstall.signatures.required を false にし、YouTubeResultSort_v1.1.0.xpi を
-    Firefox のウィンドウにドラッグ＆ドロップする
+  ※ 開発中の動作確認だけなら、about:debugging#/runtime/this-firefox の
+     「一時的なアドオンを読み込む...」でこのフォルダの manifest.json を選ぶ方法もあります
+     （Firefox を閉じると外れます）。
 
 ■ ファイル
   manifest.json  拡張機能の定義
